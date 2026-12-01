@@ -99,8 +99,8 @@
   "milano-mb-lodi-impresa-sostenibile": 1,
   "mimit-accordi-innovazione-automotive-2026": 2,
   "mimit-filiera-moda-2026": 1,
-  "mimit-invitalia-brevetti-plus-2026": 2,
-  "mimit-invitalia-on-oltre-nuove-imprese-tasso-zero": 1,
+  "mimit-invitalia-brevetti-plus-2026": 3,
+  "mimit-invitalia-on-oltre-nuove-imprese-tasso-zero": 2,
   "mimit-invitalia-smart-start-italia": 1,
   "mimit-invitalia-voucher-cloud-cybersecurity": 1,
   "mimit-nuova-sabatini-2026": 1,
@@ -124,7 +124,7 @@
   "regione-calabria-accoglienza-turistica-qualita-linea-2": 1,
   "regione-calabria-attrazione-investimenti-grandi-imprese": 1,
   "regione-calabria-caro-carburante-agricoltura-2026": 1,
-  "regione-calabria-caro-carburante-autotrasporto-2026": 2,
+  "regione-calabria-caro-carburante-autotrasporto-2026": 3,
   "regione-calabria-certificazione-parita-genere": 1,
   "regione-calabria-dunamis-assunzioni": 1,
   "regione-calabria-emersione-ricettivita-seconde-case": 1,
@@ -254,7 +254,9 @@
   "emilia-romagna-strutture-ricettive-turismo-2027": 1,
   "noi-techpark-lab-bonus": 1,
   "trento-aiuto-annuale-crescita-trentino-2026": 1,
-  "regione-calabria-milano-home-2027": 1
+  "regione-calabria-milano-home-2027": 1,
+  "abruzzo-csr-srd02-investimenti-irrigui-2026": 1,
+  "abruzzo-csr-srd03-diversificazione-agriturismi-2026": 1
  },
  "esiti": {},
  "schede": {
