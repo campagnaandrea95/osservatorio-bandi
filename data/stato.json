@@ -61,7 +61,7 @@
   "lazio-filiere-tecnologiche-2026": 2,
   "lazio-innova-atelier-immaginario-2026": 1,
   "lazio-innova-basket-bond-costi-emissione": 1,
-  "lazio-innova-finanziamenti-provvista-bei-conto-interessi": 1,
+  "lazio-innova-finanziamenti-provvista-bei-conto-interessi": 2,
   "lazio-innova-giovani-attivita-professionali-2026": 2,
   "lazio-innova-sostituzione-veicoli-commerciali": 1,
   "lazio-innova-spettacolo-dal-vivo-2027": 1,
@@ -256,7 +256,14 @@
   "trento-aiuto-annuale-crescita-trentino-2026": 1,
   "regione-calabria-milano-home-2027": 1,
   "abruzzo-csr-srd02-investimenti-irrigui-2026": 1,
-  "abruzzo-csr-srd03-diversificazione-agriturismi-2026": 1
+  "abruzzo-csr-srd03-diversificazione-agriturismi-2026": 1,
+  "lazio-innova-basket-bond-lazio": 1,
+  "ismea-piu-impresa-2026": 1,
+  "marche-annata-apistica-2027": 1,
+  "toscana-eu-blending-pmi-2026": 1,
+  "toscana-sovvenzioni-interessi-garanzie-50mila-2026": 1,
+  "toscana-contributi-emissione-obbligazioni-garanzie": 1,
+  "simest-fondo-394-energia-competitivita-internazionale": 1
  },
  "esiti": {},
  "schede": {
