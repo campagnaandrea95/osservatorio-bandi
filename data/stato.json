@@ -106,7 +106,7 @@
   "mimit-nuova-sabatini-2026": 1,
   "mimit-sviluppo-competenze-pmi-secondo-sportello-2026": 1,
   "mimit-uibm-disegni-plus-2026": 1,
-  "mimit-uibm-marchi-plus-2026": 1,
+  "mimit-uibm-marchi-plus-2026": 2,
   "molise-startup-innovative": 1,
   "molise-step-2026": 1,
   "piemonte-attrazione-investimenti-bando-a-2026": 1,
@@ -224,7 +224,7 @@
   "lazio-innova-voucher-internazionalizzazione-pmi-2027": 1,
   "cciaa-riviere-liguria-creaimpresa-2026": 1,
   "trento-aiuti-ricerca-sviluppo-lp6-2023": 1,
-  "emilia-romagna-eureca-conto-interessi-2026": 1,
+  "emilia-romagna-eureca-conto-interessi-2026": 2,
   "cciaa-riviere-liguria-voucher-digitali-green-turismo-2026": 1,
   "grosseto-rilancio-microimprese-2026": 1,
   "rimini-startup-non-agricole-2027": 1,
@@ -272,7 +272,9 @@
   "sicilia-innovazione-nuove-pmi-2026": 1,
   "sardegna-ricerche-nuove-imprese-innovative-2026": 1,
   "fvg-start-up-artigiane-2026": 1,
-  "regione-calabria-autoimpiego-lavoro-sommerso": 1
+  "regione-calabria-autoimpiego-lavoro-sommerso": 1,
+  "trento-infrastrutture-prova-sperimentazione-fesr-1-2026": 1,
+  "lazio-birrifici-artigianali-2026": 1
  },
  "esiti": {},
  "schede": {
