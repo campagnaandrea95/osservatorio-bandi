@@ -14,7 +14,7 @@
   "calabria-film-commission-opere-audiovisive-2026": 1,
   "cciaa-catanzaro-crotone-vibo-ia-impresa-2026": 1,
   "cciaa-como-lecco-voucher-ai-2026": 1,
-  "cciaa-cosenza-ai-lab-2026": 1,
+  "cciaa-cosenza-ai-lab-2026": 2,
   "cciaa-firenze-internazionalizzazione-2026": 1,
   "cciaa-firenze-nuova-costituzione": 1,
   "cciaa-gran-sasso-internazionalizzazione-2026": 1,
@@ -106,7 +106,7 @@
   "mimit-nuova-sabatini-2026": 1,
   "mimit-sviluppo-competenze-pmi-secondo-sportello-2026": 1,
   "mimit-uibm-disegni-plus-2026": 1,
-  "mimit-uibm-marchi-plus-2026": 2,
+  "mimit-uibm-marchi-plus-2026": 3,
   "molise-startup-innovative": 1,
   "molise-step-2026": 1,
   "piemonte-attrazione-investimenti-bando-a-2026": 1,
@@ -275,7 +275,9 @@
   "regione-calabria-autoimpiego-lavoro-sommerso": 1,
   "trento-infrastrutture-prova-sperimentazione-fesr-1-2026": 1,
   "lazio-birrifici-artigianali-2026": 1,
-  "basilicata-fotovoltaico-pompe-calore-accumulo-pmi-2026": 1
+  "basilicata-fotovoltaico-pompe-calore-accumulo-pmi-2026": 1,
+  "mimit-invitalia-smart-start-partenariato-germania-2026": 1,
+  "sicilia-open-innovation-call-poli-2026": 1
  },
  "esiti": {},
  "schede": {
