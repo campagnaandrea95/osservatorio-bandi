@@ -2923,15 +2923,15 @@
   "tipologia": "Innovazione",
   "territorio": "Umbria",
   "stato": "Attivo",
-  "scadenza": "30/11/2026",
+  "scadenza": "30/11/2026 (domande dal 01/10/2026; termine chiuso)",
   "scadenza_iso": "2026-11-30",
   "pubblicato_il": "",
   "segnalato_il": "2026-11-06",
-  "sintesi": "Sovvenzioni per investimenti in tecnologie strategiche STEP (regime istituito con DGR 790/2026).",
-  "beneficiari": "n.d.",
-  "agevolazione": "Sovvenzione; importi n.d.",
+  "sintesi": "Sovvenzioni per investimenti produttivi in tecnologie strategiche STEP con eventuale progetto di ricerca e sviluppo (regime DGR 790/2026). Domande dal 1° ottobre al 30 novembre 2026: termine scaduto.",
+  "beneficiari": "Grandi imprese, anche in partenariato con PMI, con investimenti in Umbria",
+  "agevolazione": "Sovvenzione per investimenti produttivi (obbligatori) e R&S (opzionale, TRL iniziale ≥5, finale ≥7), fino all'80% per alcune attività di R&S; dotazione oltre 15,4 M€",
   "link": "https://www.sviluppumbria.it/-/avviso-step-2026-linea-a-sovvenzione-strategic-technologies-for-europe-platform-step-",
-  "da_verificare": true
+  "da_verificare": false
  },
  {
   "id": "sviluppumbria-icc-2026-2028",
