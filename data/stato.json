@@ -105,7 +105,7 @@
   "mimit-invitalia-voucher-cloud-cybersecurity": 1,
   "mimit-nuova-sabatini-2026": 1,
   "mimit-sviluppo-competenze-pmi-secondo-sportello-2026": 1,
-  "mimit-uibm-disegni-plus-2026": 1,
+  "mimit-uibm-disegni-plus-2026": 2,
   "mimit-uibm-marchi-plus-2026": 3,
   "molise-startup-innovative": 1,
   "molise-step-2026": 1,
@@ -263,7 +263,7 @@
   "toscana-eu-blending-pmi-2026": 1,
   "toscana-sovvenzioni-interessi-garanzie-50mila-2026": 1,
   "toscana-contributi-emissione-obbligazioni-garanzie": 1,
-  "simest-fondo-394-energia-competitivita-internazionale": 1,
+  "simest-fondo-394-energia-competitivita-internazionale": 2,
   "piemonte-energie-rinnovabili-imprese-2026": 1,
   "vda-nuovo-bando-ricerca-sviluppo-2026": 1,
   "lombardia-mercati-lombardi-2027": 1,
@@ -298,7 +298,9 @@
   "cariplo-get-it-call4impact-2026": 1,
   "puglia-sviluppo-nidi-jtf-taranto-2026": 1,
   "irfis-capitale-circolante-commercio-2026": 1,
-  "irfis-editoria-2026": 1
+  "irfis-editoria-2026": 1,
+  "fvg-economia-circolare-pmi-manifatturiere-2026": 1,
+  "piemonte-fiere-artigiane-2027": 1
  },
  "esiti": {},
  "schede": {
