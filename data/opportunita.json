@@ -5524,5 +5524,23 @@
   "agevolazione": "Voucher (importi n.d.); dotazione 1,6 M€",
   "link": "https://www.eni.com/eni-basilicata/it-IT/media/news/2026/06/278/strumenti.html",
   "da_verificare": true
+ },
+ {
+  "id": "regione-sicilia-bit-milano-2027",
+  "n": 310,
+  "titolo": "Avviso BIT 2027 – partecipazione delle imprese turistiche siciliane alla Borsa Internazionale del Turismo di Milano",
+  "ente": "Regione Siciliana – Assessorato Turismo, Sport e Spettacolo (Servizio 11)",
+  "tipologia": "Internazionalizzazione",
+  "territorio": "Sicilia",
+  "stato": "Attivo",
+  "scadenza": "11/01/2027 ore 23:00 (domande dal 21/12/2026 ore 8:00 su fit.regione.sicilia.it)",
+  "scadenza_iso": "2027-01-11",
+  "pubblicato_il": "2026-12-11",
+  "segnalato_il": "2026-12-22",
+  "sintesi": "Le PMI turistiche siciliane possono candidarsi per ottenere una postazione nello stand della Regione alla BIT di Milano (9-11 febbraio 2027). Non è un contributo in denaro: l'aiuto consiste nello spazio espositivo assegnato, con graduatoria basata su fatturato, e-commerce, personale e sito in lingua estera.",
+  "beneficiari": "MPMI turistiche con sede in Sicilia (ATECO I55 alloggio, I56 ristorazione, O79 agenzie e tour operator, S90-S91-S93), singole o aggregate",
+  "agevolazione": "Aiuto indiretto de minimis: assegnazione di postazioni espositive (quota di aiuto pari al 20-40% della spesa sostenuta dalla Regione); nessun contributo diretto",
+  "link": "https://www.regione.sicilia.it/system/files/2026-12/Decreto%20approvazione%20Avviso%20Bit%202027%20firmato.pdf",
+  "da_verificare": false
  }
 ]
