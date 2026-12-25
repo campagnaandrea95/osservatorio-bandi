@@ -5632,5 +5632,41 @@
   "agevolazione": "n.d.",
   "link": "https://new.regione.vda.it/europa/progetti/bandi-e-avvisi",
   "da_verificare": true
+ },
+ {
+  "id": "trento-fesr-3-2026-startup-innovative",
+  "n": 316,
+  "titolo": "Contributi per progetti di startup innovative – Avviso FESR n. 3/2026",
+  "ente": "Provincia autonoma di Trento",
+  "tipologia": "Avvio d'impresa e startup",
+  "territorio": "Provincia di Trento",
+  "stato": "Da attivare",
+  "scadenza": "apertura n.d. (date pubblicate almeno 30 giorni prima dell'apertura)",
+  "scadenza_iso": "",
+  "pubblicato_il": "2026-12-21",
+  "segnalato_il": "2026-12-25",
+  "sintesi": "Avviso in preparazione per sostenere avvio, consolidamento e crescita di startup innovative trentine nelle aree della strategia di specializzazione intelligente. La scheda risulta 'in fase di sviluppo': le date di apertura non sono ancora note.",
+  "beneficiari": "Piccole imprese iscritte da non più di 4 anni al Registro imprese e alla sezione speciale startup innovative, non quotate e senza utili distribuiti",
+  "agevolazione": "Contributo a fondo perduto del 70% della spesa ammissibile (spesa da 50.000 a 500.000 euro), art. 22 GBER; dotazione 4,5 milioni di euro",
+  "link": "https://www.provincia.tn.it/Servizi/Avviso-FESR-3-2026-Contributi-per-progetti-di-startup-innovative",
+  "da_verificare": false
+ },
+ {
+  "id": "fvg-internazionalizzazione-imprese-2026",
+  "n": 317,
+  "titolo": "Contributi per l'internazionalizzazione delle imprese del Friuli Venezia Giulia – bando 2026",
+  "ente": "Regione Friuli Venezia Giulia (gestione Camere di commercio FVG)",
+  "tipologia": "Internazionalizzazione",
+  "territorio": "Friuli Venezia Giulia",
+  "stato": "Attivo",
+  "scadenza": "n.d. (stato dello sportello da verificare)",
+  "scadenza_iso": "",
+  "pubblicato_il": "",
+  "segnalato_il": "2026-12-25",
+  "sintesi": "Contributi a fondo perduto per progetti di sviluppo sui mercati esteri e di internazionalizzazione digitale delle imprese con attività in FVG (L.R. 2/1992, capo VIII); domande alle Camere di commercio competenti per territorio.",
+  "beneficiari": "Imprese con sede di attività in Friuli Venezia Giulia, iscritte al Registro imprese e attive",
+  "agevolazione": "Contributo a fondo perduto, fino a 100.000 euro (dato da aggregatore)",
+  "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA303/",
+  "da_verificare": true
  }
 ]
