@@ -2581,11 +2581,11 @@
   "tipologia": "Innovazione",
   "territorio": "Campania",
   "stato": "Da attivare",
-  "scadenza": "avvisi da pubblicare (programma approvato dalla Giunta il 04/11/2026)",
+  "scadenza": "Linea A: 22/02/2027; Linea B: avviso da pubblicare",
   "scadenza_iso": "",
   "pubblicato_il": "",
   "segnalato_il": "2026-11-06",
-  "sintesi": "200 M€ per investimenti in tecnologie digitali, pulite e biotecnologie: Linea A imprese consolidate (min 2 M€), Linea B con metà riservata a imprese giovani (min 1 M€).",
+  "sintesi": "200 M€ per investimenti in tecnologie digitali, pulite e biotecnologie: Linea A imprese consolidate (min 2 M€), Linea B con metà riservata a imprese giovani (min 1 M€). La Linea A (STEP) è stata pubblicata il 23/12/2026 (domande 28/01-22/02/2027); la Linea B resta da attivare.",
   "beneficiari": "Imprese consolidate e di recente costituzione",
   "agevolazione": "Contributi fino a 15 M€ (Linea A) o 5 M€ (Linea B); dotazione 200 M€",
   "link": "https://www.metropolisweb.it/2026/11/05/dalla-regione-campania-346-milioni-di-euro-destinati-alle-imprese/",
@@ -5668,5 +5668,23 @@
   "agevolazione": "Contributo a fondo perduto, fino a 100.000 euro (dato da aggregatore)",
   "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/economia-imprese/industria/FOGLIA303/",
   "da_verificare": true
+ },
+ {
+  "id": "regione-campania-campania-innovativa-linea-a-step-2027",
+  "n": 318,
+  "titolo": "Campania Innovativa – Linea A (STEP), III edizione",
+  "ente": "Regione Campania (PR FESR 2021-2027)",
+  "tipologia": "Investimenti produttivi",
+  "territorio": "Campania",
+  "stato": "Da attivare",
+  "scadenza": "22/02/2027 ore 12:00 (domande dal 28/01/2027)",
+  "scadenza_iso": "2027-02-22",
+  "pubblicato_il": "2026-12-23",
+  "segnalato_il": "2026-12-28",
+  "sintesi": "Contributi a fondo perduto per investimenti produttivi in Campania nelle tecnologie critiche STEP (digitali e deep tech, tecnologie pulite, biotecnologie), con possibili attività accessorie di R&S; spese minime 2 milioni di euro, graduatoria con premialità per nuova occupazione. Avviso approvato con D.D. n. 307 del 18/12/2026, dotazione 100 milioni di euro.",
+  "beneficiari": "Imprese di qualsiasi dimensione, singole o in aggregazioni stabili già costituite",
+  "agevolazione": "Fondo perduto (intensità e massimali nell'avviso); progetti da almeno 2 M€; dotazione 100 M€",
+  "link": "https://prfesr2127.regione.campania.it/2026/12/23/campania-innovativa-linea-a-step-domande-di-agevolazione-online/",
+  "da_verificare": false
  }
 ]
